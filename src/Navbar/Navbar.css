@@ -1,0 +1,10 @@
+.navbar {
+    width: 231px;
+    background-color: rgba(0, 0, 0, 0.1);
+    height: 1000px;
+    position: sticky;
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
